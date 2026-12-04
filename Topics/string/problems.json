@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T05:59:32.804Z",
+  "updatedAt": "2026-12-04T06:00:50.614Z",
   "problems": [
+    {
+      "frontendId": "824",
+      "title": "Goat Latin",
+      "slug": "goat-latin",
+      "problemName": "0824-goat-latin",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/goat-latin/",
+      "folderPath": "0824-goat-latin/",
+      "readmePath": "0824-goat-latin/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0824-goat-latin.py",
+          "path": "0824-goat-latin/0824-goat-latin.py",
+          "sha": "8f9ab60e3a256683c75f6bf3fd69e0159fe0c26c",
+          "lastSyncedAt": "2026-12-04T06:00:50.614Z"
+        }
+      ]
+    },
     {
       "frontendId": "844",
       "title": "Backspace String Compare",
