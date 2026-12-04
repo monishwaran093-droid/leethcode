@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-04T05:57:31.368Z",
+  "updatedAt": "2026-12-04T05:59:32.804Z",
   "problems": [
     {
       "frontendId": "496",
@@ -24,6 +24,26 @@
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.py",
           "sha": "06edcb6a1a74571fa9db7f6363aed70cfb285f6a",
           "lastSyncedAt": "2026-12-04T05:57:31.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "844",
+      "title": "Backspace String Compare",
+      "slug": "backspace-string-compare",
+      "problemName": "0844-backspace-string-compare",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/backspace-string-compare/",
+      "folderPath": "0844-backspace-string-compare/",
+      "readmePath": "0844-backspace-string-compare/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0844-backspace-string-compare.py",
+          "path": "0844-backspace-string-compare/0844-backspace-string-compare.py",
+          "sha": "3123c303bf8d3c81fb1bdcb2a1743134429dcf25",
+          "lastSyncedAt": "2026-12-04T05:59:32.804Z"
         }
       ]
     }
