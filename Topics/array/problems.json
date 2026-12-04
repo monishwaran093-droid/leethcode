@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T05:58:42.722Z",
+  "updatedAt": "2026-12-04T05:59:53.879Z",
   "problems": [
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0063-unique-paths-ii.py",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.py",
+          "sha": "f9827bff90e66677bbd24c1f870a73a60c67fd78",
+          "lastSyncedAt": "2026-12-04T05:59:53.879Z"
+        }
+      ]
+    },
     {
       "frontendId": "283",
       "title": "Move Zeroes",
