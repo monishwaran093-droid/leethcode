@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "backtracking",
+    "name": "Backtracking",
+    "tagId": "14"
+  },
+  "updatedAt": "2026-12-04T06:00:28.178Z",
+  "problems": [
+    {
+      "frontendId": "980",
+      "title": "Unique Paths III",
+      "slug": "unique-paths-iii",
+      "problemName": "0980-unique-paths-iii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-iii/",
+      "folderPath": "0980-unique-paths-iii/",
+      "readmePath": "0980-unique-paths-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0980-unique-paths-iii.py",
+          "path": "0980-unique-paths-iii/0980-unique-paths-iii.py",
+          "sha": "ad1a465b8682a9d584b1e10f66562728e4a1c972",
+          "lastSyncedAt": "2026-12-04T06:00:28.178Z"
+        }
+      ]
+    }
+  ]
+}
