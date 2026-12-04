@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-04T06:00:57.953Z",
+  "updatedAt": "2026-12-04T06:01:10.118Z",
   "problems": [
     {
       "frontendId": "1343",
@@ -24,6 +24,26 @@
           "path": "1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold.py",
           "sha": "c821d23bb482233d44f69821e7ff1b7f9f064cc3",
           "lastSyncedAt": "2026-12-04T06:00:57.953Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1456",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "problemName": "1456-maximum-number-of-vowels-in-a-substring-of-given-length",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "folderPath": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/",
+      "readmePath": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1456-maximum-number-of-vowels-in-a-substring-of-given-length.py",
+          "path": "1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.py",
+          "sha": "e4078176f06c53cb60678da9c1eb4431df48303b",
+          "lastSyncedAt": "2026-12-04T06:01:10.118Z"
         }
       ]
     }
