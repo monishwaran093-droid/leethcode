@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T06:01:19.971Z",
+  "updatedAt": "2026-12-09T07:38:36.801Z",
   "problems": [
     {
       "frontendId": "63",
@@ -144,6 +144,26 @@
           "path": "1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.py",
           "sha": "b1f6b6ad449a38cfb1d7a75486d28d8352ba15fc",
           "lastSyncedAt": "2026-12-04T05:58:18.308Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2256-minimum-average-difference.py",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
+          "sha": "eb94da6cdaa4055f5f7af28e55e5fdc59d691f82",
+          "lastSyncedAt": "2026-12-09T07:38:36.801Z"
         }
       ]
     }
