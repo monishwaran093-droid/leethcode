@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "geometry",
+    "name": "Geometry",
+    "tagId": "38"
+  },
+  "updatedAt": "2026-12-14T06:13:20.243Z",
+  "problems": [
+    {
+      "frontendId": "2481",
+      "title": "Minimum Cuts to Divide a Circle",
+      "slug": "minimum-cuts-to-divide-a-circle",
+      "problemName": "2481-minimum-cuts-to-divide-a-circle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/",
+      "folderPath": "2481-minimum-cuts-to-divide-a-circle/",
+      "readmePath": "2481-minimum-cuts-to-divide-a-circle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2481-minimum-cuts-to-divide-a-circle.py",
+          "path": "2481-minimum-cuts-to-divide-a-circle/2481-minimum-cuts-to-divide-a-circle.py",
+          "sha": "c126bf46af54189d1095ef7861480e98ff3c42b8",
+          "lastSyncedAt": "2026-12-14T06:13:20.243Z"
+        }
+      ]
+    }
+  ]
+}
