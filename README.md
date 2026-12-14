@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 5 | 4 | 1 | 0 |
+| 6 | 5 | 1 | 0 |
 
 ## Activity
 
@@ -17,21 +17,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: |
 | 2026-12-04 | 3 |
 | 2026-12-09 | 1 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 60% |
-| Math | 3 | 60% |
-| Number Theory | 2 | 40% |
-| Euclidean Algorithm | 1 | 20% |
-| Greatest Common Divisor | 1 | 20% |
-| Hash Table | 1 | 20% |
-| Monotonic Stack | 1 | 20% |
-| Prefix Sum | 1 | 20% |
-| Stack | 1 | 20% |
+| Math | 4 | 67% |
+| Array | 3 | 50% |
+| Number Theory | 3 | 50% |
+| Euclidean Algorithm | 1 | 17% |
+| Greatest Common Divisor | 1 | 17% |
+| Hash Table | 1 | 17% |
+| Monotonic Stack | 1 | 17% |
+| Prefix Sum | 1 | 17% |
+| Stack | 1 | 17% |
 
 ## Topics
 
@@ -49,10 +49,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hamiltonian Path](Topics/hamiltonian-path/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Linked List](Topics/linked-list/) | 4 |
-| [Math](Topics/math/) | 4 |
+| [Math](Topics/math/) | 5 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
-| [Number Theory](Topics/number-theory/) | 2 |
+| [Number Theory](Topics/number-theory/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
