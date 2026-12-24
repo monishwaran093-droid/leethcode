@@ -5,34 +5,35 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 7 | 2 | 0 |
+| 10 | 7 | 3 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 3 |
+| 1 days | 1 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-04 | 3 |
 | 2026-12-09 | 1 |
 | 2026-12-14 | 5 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 7 | 78% |
-| Array | 3 | 33% |
-| Number Theory | 3 | 33% |
-| Euclidean Algorithm | 1 | 11% |
-| Geometry | 1 | 11% |
-| Greatest Common Divisor | 1 | 11% |
-| Hash Table | 1 | 11% |
-| Monotonic Stack | 1 | 11% |
-| Prefix Sum | 1 | 11% |
-| Simulation | 1 | 11% |
+| Math | 8 | 80% |
+| Array | 3 | 30% |
+| Number Theory | 3 | 30% |
+| Brainteaser | 1 | 10% |
+| Euclidean Algorithm | 1 | 10% |
+| Geometry | 1 | 10% |
+| Greatest Common Divisor | 1 | 10% |
+| Hash Table | 1 | 10% |
+| Monotonic Stack | 1 | 10% |
+| Prefix Sum | 1 | 10% |
 
 ## Topics
 
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Brainteaser](Topics/brainteaser/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
@@ -51,7 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hamiltonian Path](Topics/hamiltonian-path/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Linked List](Topics/linked-list/) | 4 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 3 |
