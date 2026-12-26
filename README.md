@@ -5,13 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 7 | 3 | 0 |
+| 11 | 8 | 3 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 4 |
+| 1 days | 1 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -19,27 +19,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-09 | 1 |
 | 2026-12-14 | 5 |
 | 2026-12-24 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 8 | 80% |
-| Array | 3 | 30% |
-| Number Theory | 3 | 30% |
-| Brainteaser | 1 | 10% |
-| Euclidean Algorithm | 1 | 10% |
-| Geometry | 1 | 10% |
-| Greatest Common Divisor | 1 | 10% |
-| Hash Table | 1 | 10% |
-| Monotonic Stack | 1 | 10% |
-| Prefix Sum | 1 | 10% |
+| Math | 8 | 73% |
+| Array | 4 | 36% |
+| Number Theory | 3 | 27% |
+| Hash Table | 2 | 18% |
+| Simulation | 2 | 18% |
+| Brainteaser | 1 | 9% |
+| Euclidean Algorithm | 1 | 9% |
+| Geometry | 1 | 9% |
+| Greatest Common Divisor | 1 | 9% |
+| Monotonic Stack | 1 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
+| [Array](Topics/array/) | 9 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
@@ -51,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Geometry](Topics/geometry/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Hamiltonian Path](Topics/hamiltonian-path/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Linked List](Topics/linked-list/) | 4 |
 | [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 2 |
@@ -59,8 +60,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Number Theory](Topics/number-theory/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 1 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
+| [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
